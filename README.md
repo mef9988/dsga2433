@@ -5,7 +5,7 @@ This repository contains Mark Freeman's final project submission for DSGA-2433.
 ### Prerequisites
 You need `uv`, `docker`, and `docker-compose`.
 
-From this directory, start the PostgreSQL container:
+From the `p4` directory, start the PostgreSQL container:
 
 ```
 docker-compose up -d
