@@ -1,0 +1,17 @@
+Medical Intake Packet #1797557913
+Age: 49
+Sex: male
+BMI: 34.2
+Children: 2
+Smoker: yes
+Region: northeast
+Annual_Charges: $43,850.00
+---
+Medical Intake Packet #1797557914
+Age: 31
+Sex: female
+BMI: 23.1
+Children: 0
+Smoker: no
+Region: southwest
+Annual_Charges: $4,120.00
